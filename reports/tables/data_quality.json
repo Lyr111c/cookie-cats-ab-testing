@@ -1,0 +1,25 @@
+{
+  "rows": 90189,
+  "missing_cells": 0,
+  "duplicate_userids": 0,
+  "sha256": "5ab54d761fbddcd50de7b88e4eaf7837cba4569474f50c043a4d17ee342c46bd",
+  "expected_allocation_assumption": [
+    0.5,
+    0.5
+  ],
+  "srm_alpha": 0.01,
+  "seed": 20261209,
+  "group_counts": {
+    "gate_30": 44700,
+    "gate_40": 45489
+  },
+  "srm_statistic": 6.9024049496058275,
+  "srm_p_value": 0.008607987810836262,
+  "srm_pass": false,
+  "zero_round_users": 3994,
+  "max_rounds": 49854,
+  "pooled_p99": 493.0,
+  "current_sample_mde_pp": 0.7376152186491725,
+  "target_power": 0.8,
+  "sql_python_metrics_match": true
+}
